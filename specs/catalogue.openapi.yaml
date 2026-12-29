@@ -1,0 +1,25 @@
+openapi: 3.0.3
+info:
+  title: Product Catalogue API
+  version: 1.0.0
+  description: Starter catalogue specification for contract-first governance practice.
+  contact:
+    name: Integration Architecture Team
+    email: architecture@example.com
+servers:
+  - url: https://api.example.com/catalogue/v1
+    description: Example environment
+tags:
+  - name: Offers
+    description: Product catalogue offer operations.
+paths:
+  /offers:
+    get:
+      summary: List catalogue offers
+      description: Returns available product catalogue offers for the requesting channel.
+      operationId: listOffers
+      tags:
+        - Offers
+      responses:
+        "200":
+          description: OK
